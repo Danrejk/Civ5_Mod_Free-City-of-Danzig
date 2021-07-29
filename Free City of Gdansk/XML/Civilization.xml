@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <Civilizations>
+    <Row>
+      <Type>CIVILIZATION_GDANSK</Type>
+      <Description>TXT_KEY_CIV_GDANSK_DESC</Description>
+      <Civilopedia></Civilopedia>
+      <CivilopediaTag>TXT_KEY_CIV5_GDANSK</CivilopediaTag>
+      <Strategy></Strategy>
+      <Playable>1</Playable>
+      <AIPlayable>1</AIPlayable>
+      <ShortDescription>TXT_KEY_CIV_GDANSK_SHORT_DESC</ShortDescription>
+      <Adjective>TXT_KEY_CIV_GDANSK_ADJECTIVE</Adjective>
+      <DefaultPlayerColor>PLAYERCOLOR_CIVILIZATION_GDANSK</DefaultPlayerColor>
+      <ArtDefineTag>ART_DEF_CIVILIZATION_GDANSK</ArtDefineTag>
+      <ArtStyleType>ARTSTYLE_EUROPEAN</ArtStyleType>
+      <ArtStyleSuffix>_EURO</ArtStyleSuffix>
+      <ArtStylePrefix>EUROPEAN</ArtStylePrefix>
+      <DerivativeCiv></DerivativeCiv>
+      <PortraitIndex>0</PortraitIndex>
+      <IconAtlas>GDANSK_COLOR_ATLAS</IconAtlas>
+      <!--<AlphaIconAtlas>GDANSK_ALPHA_ATLAS</AlphaIconAtlas>-->
+      <MapImage>Gdansk_Map.dds</MapImage>
+      <DawnOfManQuote>TXT_KEY_CIV5_DAWN_GDANSK_TEXT</DawnOfManQuote>
+      <DawnOfManImage>Heinrich_Sahm_LS.dds</DawnOfManImage>
+      <DawnOfManAudio></DawnOfManAudio>
+      <SoundtrackTag></SoundtrackTag>
+    </Row>
+  </Civilizations>
+
+  <Civilization_BuildingClassOverrides>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <BuildingClassType>BUILDINGCLASS_HARBOR</BuildingClassType>
+      <BuildingType>BUILDING_THEGDANSKCRANE</BuildingType>
+    </Row>
+  </Civilization_BuildingClassOverrides>
+  <Civilization_CityNames>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_0</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_1</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_2</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_3</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_4</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_5</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_6</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_7</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_8</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_9</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_10</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_11</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_12</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_13</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_14</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_15</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_16</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_17</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_18</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_19</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_20</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_21</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_22</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_23</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_24</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_25</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_26</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_27</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_28</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_29</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_30</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_31</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_32</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_33</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_34</CityName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <CityName>TXT_KEY_CITY_NAME_GDANSK_35</CityName>
+    </Row>
+  </Civilization_CityNames>
+  <!-- Civilization_DisableTechs -->
+  <Civilization_FreeBuildingClasses>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <BuildingClassType>BUILDINGCLASS_PALACE</BuildingClassType>
+    </Row>
+  </Civilization_FreeBuildingClasses>
+  <Civilization_FreeTechs>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <TechType>TECH_AGRICULTURE</TechType>
+    </Row>
+  </Civilization_FreeTechs>
+  <Civilization_FreeUnits>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <UnitClassType>UNITCLASS_SETTLER</UnitClassType>
+      <UnitAIType>UNITAI_SETTLE</UnitAIType>
+      <Count>1</Count>
+    </Row>
+  </Civilization_FreeUnits>
+  <Civilization_Leaders>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <LeaderheadType>LEADER_HEINRICH_SAHM</LeaderheadType>
+    </Row>
+  </Civilization_Leaders>
+  <Civilization_Religions>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <ReligionType>RELIGION_CHRISTIANITY</ReligionType>
+    </Row>
+  </Civilization_Religions>
+  <Civilization_SpyNames>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_0</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_1</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_2</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_3</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_4</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_5</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_6</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_7</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_8</SpyName>
+    </Row>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <SpyName>TXT_KEY_SPY_NAME_GDANSK_9</SpyName>
+    </Row>
+  </Civilization_SpyNames>
+  <Civilization_UnitClassOverrides>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <UnitClassType>UNITCLASS_FRIGATE</UnitClassType>
+      <UnitType>UNIT_GREAT_FRIGATE</UnitType>
+    </Row>
+  </Civilization_UnitClassOverrides>
+  <Civilization_Start_Along_Ocean>
+    <Row>
+      <CivilizationType>CIVILIZATION_GDANSK</CivilizationType>
+      <StartAlongOcean>1</StartAlongOcean>
+    </Row>
+  </Civilization_Start_Along_Ocean>
+  <!-- Civilization_Start_Along_River -->
+  <!-- Civilization_Start_Region_Priority -->
+  <!-- Civilization_Start_Region_Avoid -->
+  <!-- Civilization_Start_Place_First_Along_Ocean -->
+
+  <PlayerColors>
+    <Row>
+      <Type>PLAYERCOLOR_CIVILIZATION_GDANSK</Type>
+      <PrimaryColor>COLOR_CIVILIZATION__GDANSK_ICON</PrimaryColor>
+      <SecondaryColor>COLOR_CIVILIZATION__GDANSK_BACKGROUND</SecondaryColor>
+      <TextColor>COLOR_PLAYER_WHITE_TEXT</TextColor>
+    </Row>
+  </PlayerColors>
+  <Colors>
+    <Row>
+      <Type>COLOR_CIVILIZATION__GDANSK_ICON</Type>
+      <Red>1</Red>
+      <Green>0.9529411764705882</Green>
+      <Blue>0.5803921568627451</Blue>
+      <Alpha>1.0</Alpha>
+    </Row>
+  </Colors>
+  <Colors>
+    <Row>
+      <Type>COLOR_CIVILIZATION__GDANSK_BACKGROUND</Type>
+      <Red>0.5372549019607843</Red>
+      <Green>0.09411764705882353</Green>
+      <Blue>0.09411764705882353</Blue>
+      <Alpha>1.0</Alpha>
+    </Row>
+  </Colors>
+
+  <Language_en_US>
+    <Row Tag="TXT_KEY_CIV_GDANSK_DESC">
+      <Text>Free City of Gdansk</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_FACTOID_HEADING">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_FACTOID_TEXT">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_1">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_10">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_11">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_2">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_3">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_4">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_5">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_6">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_7">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_8">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_HEADING_9">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_1">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_10">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_11">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_2">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_3">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_4">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_5">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_6">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_7">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_8">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TEXT_9">
+      <Text><!-- Add Civilopedia text here --></Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_GDANSK_TITLE">
+      <Text>Free City of Gdansk</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV_GDANSK_SHORT_DESC">
+      <Text>Free City of Gdansk</Text>
+      <Plurality>2</Plurality>
+    </Row>
+    <Row Tag="TXT_KEY_CIV_GDANSK_ADJECTIVE">
+      <Text>Gdansk</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CIV5_DAWN_GDANSK_TEXT">
+      <Text>Ooga Booga ciekawe ile rzeczy nie działa XDD TEEEEEEEEEEEEEEEEEEEEEXT</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_0">
+      <Text>Gdansk</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_1">
+      <Text>Sopot</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_2">
+      <Text>Oliwa</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_3">
+      <Text>Brzezno</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_4">
+      <Text>Pruszcz Gdanski</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_5">
+      <Text>Wrzeszcz</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_6">
+      <Text>Orunia</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_7">
+      <Text>Kowale</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_8">
+      <Text>Borkowo</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_9">
+      <Text>Sztutowo</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_10">
+      <Text>Nowy Dwor</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_11">
+      <Text>Pszczolki</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_12">
+      <Text>Osowa</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_13">
+      <Text>Westerplatte</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_14">
+      <Text>Matarnia</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_15">
+      <Text>Nowy Port</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_16">
+      <Text>Zaspa</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_17">
+      <Text>Przymorze</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_18">
+      <Text>Mlyniska</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_19">
+      <Text>Piecki</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_20">
+      <Text>Migowo</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_21">
+      <Text>Brzezno</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_22">
+      <Text>Bretowo</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_23">
+      <Text>Aniolki</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_24">
+      <Text>Jasien</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_25">
+      <Text>Kokoszki</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_26">
+      <Text>Stogi</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_27">
+      <Text>Zabianka</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_28">
+      <Text>Wejhera</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_29">
+      <Text>Jelitkowo</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_30">
+      <Text>Tysiaclecia</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_31">
+      <Text>Wyspa Sobieszewska</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_32">
+      <Text>Cedry Wielkie</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_33">
+      <Text>Nowy Staw</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_34">
+      <Text>Przejazdowo</Text>
+    </Row>
+    <Row Tag="TXT_KEY_CITY_NAME_GDANSK_35">
+      <Text>G d y n i a</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_0">
+      <Text>Hans</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_1">
+      <Text>Andrzej</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_2">
+      <Text>Pawel</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_3">
+      <Text>Milena</Text>
+      <Gender>feminine</Gender>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_4">
+      <Text>Grzegorz Brzeczyszczykiewicz</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_5">
+      <Text>Helga</Text>
+      <Gender>feminine</Gender>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_6">
+      <Text>Polak</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_7">
+      <Text>Kaszub</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_8">
+      <Text>Niemiec</Text>
+    </Row>
+    <Row Tag="TXT_KEY_SPY_NAME_GDANSK_9">
+      <Text>Maciej</Text>
+    </Row>
+  </Language_en_US>
+</GameData>

@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="6c5bd769-f214-448e-b71a-8ab17bc4eff4" version="69">
+  <Properties>
+    <Name>Free City of Gdansk</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Adds Free City of Gdansk to the game</Teaser>
+    <Description>Adds Free City of Gdansk to the game</Description>
+    <Authors>Naten_</Authors>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>0</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>0</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="996D3E4EA15DA5286F4C9E2C93085768" import="0">ART/ArtDefine.xml</File>
+    <File md5="94F7A5384B99F73DBEE8A129DF977DE6" import="1">ART/GdanskModAtlas128.dds</File>
+    <File md5="19A060E2F05EBD3D89D330B7BE9D29E2" import="1">ART/GdanskModAtlas214.dds</File>
+    <File md5="CEA30B71A2AAF1208205D689A892A21B" import="1">ART/GdanskModAtlas256.dds</File>
+    <File md5="D53356CD86D532BABADDF39DF9C2C405" import="1">ART/GdanskModAtlas32.dds</File>
+    <File md5="7EEA0CA23F3399BA9D7B23392082EF81" import="1">ART/GdanskModAtlas45.dds</File>
+    <File md5="993600B4EDC0B4EA33E41878DCDD46D4" import="1">ART/GdanskModAtlas64.dds</File>
+    <File md5="BE1D71D9FFAE8D5B703D35F73CBA06A9" import="1">ART/GdanskModAtlas80.dds</File>
+    <File md5="D4821B0E19A5040705210BC1261841C9" import="1">ART/Gdansk_Map.dds</File>
+    <File md5="15F6DC5B21BA40C3A385AD03AE4D5BD9" import="1">ART/Heinrich_Sahm.dds</File>
+    <File md5="C68DB361549087156BD551974E889FA0" import="1">ART/Heinrich_Sahm_DOM.dds</File>
+    <File md5="BE7ABA0D12BAEA38F26CF6EA9FCAE137" import="1">ART/Heinrich_Sahm_LS.dds</File>
+    <File md5="210604CD8C645BAF65E120E9C07F822F" import="0">XML/Buildings.xml</File>
+    <File md5="67DCCFF5FE4B95D594C16E91820AB223" import="0">XML/Civilization.xml</File>
+    <File md5="E12D540B936327E78F35A38AB8EF60C5" import="0">XML/Heinrich_Sahm.xml</File>
+    <File md5="02C3EC3360892856B5B1BFFC4ABC1A37" import="0">XML/Leader.xml</File>
+    <File md5="A2C4A6CAEC3B37EBF0209DDF5E42C622" import="0">XML/Trait.xml</File>
+    <File md5="E202E2330F569BF9486A60E9C07413AC" import="0">XML/Units.xml</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>ART/ArtDefine.xml</UpdateDatabase>
+      <UpdateDatabase>XML/Buildings.xml</UpdateDatabase>
+      <UpdateDatabase>XML/Civilization.xml</UpdateDatabase>
+      <UpdateDatabase>XML/Heinrich_Sahm.xml</UpdateDatabase>
+      <UpdateDatabase>XML/Leader.xml</UpdateDatabase>
+      <UpdateDatabase>XML/Trait.xml</UpdateDatabase>
+      <UpdateDatabase>XML/Units.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+</Mod>
